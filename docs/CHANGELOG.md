@@ -4,6 +4,15 @@ Todos los cambios notables de este proyecto se documentan aquí.
 El formato sigue [Keep a Changelog](https://keepachangelog.com/es-ES/1.0.0/)
 y este proyecto usa [Versionado Semántico](https://semver.org/lang/es/).
 
+## [1.1.0] - 2026-12-18
+
+### Añadido
+
+- Opción `--veces N` para imprimir el saludo varias veces.
+- Opción `--mayusculas` para imprimir el saludo en MAYÚSCULAS.
+- Opción `--version` para mostrar la versión del programa.
+- Pruebas adicionales para las nuevas opciones.
+
 ## [1.0.0] - 2026-12-18
 
 ### Añadido

@@ -11,6 +11,15 @@ python3 src/saludo.py
 
 python3 src/saludo.py --nombre Ana
 # → ¡Hola, Ana!
+
+python3 src/saludo.py --nombre Ana --veces 3
+# → ¡Hola, Ana!  (3 veces)
+
+python3 src/saludo.py --mayusculas
+# → ¡HOLA, MUNDO!
+
+python3 src/saludo.py --version
+# → saludo.py 1.1.0
 ```
 
 ## Pruebas
